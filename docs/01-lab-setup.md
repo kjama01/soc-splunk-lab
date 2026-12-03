@@ -15,7 +15,7 @@ The purpose of this stage is to prepare the virtual infrastructure required for 
 | Operating System | Ubuntu | Windows 11 |
 | Hostname | soc-splunk | SOC-WIN11-01 |
 | RAM | 6 GB | 4 GB |
-| vCPU | 2 | 2 |
+| vCPU | 2 | 4 |
 | Disk Space | 60 GB | 80 GB |
 | Network Mode | NAT | NAT |
 | IP Address | 192.168.100.10 | DHCP |
