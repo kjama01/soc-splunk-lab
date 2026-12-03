@@ -36,3 +36,42 @@ The SIEM server will use a static IP address to ensure a consistent destination 
 | SIEM Server IP | 192.168.100.10 |
 | Windows Endpoint IP | DHCP assigned |
 | Log Forwarding Port | TCP 9997 |
+
+### VMware NAT Configuration
+
+Both virtual machines were connected to the VMnet8
+NAT network.
+
+![VMware NAT Network](../screenshots/01-lab-setup/01-vmware-nat-network.png)
+
+### NAT Gateway and DHCP Configuration
+
+The NAT gateway provides external network connectivity,
+while the DHCP service automatically assigns network
+parameters to the Windows endpoint.
+
+![NAT Gateway](../screenshots/01-lab-setup/02-nat-gateway-settings.png)
+
+![DHCP Configuration](../screenshots/01-lab-setup/03-dhcp-settings.png)
+
+### Ubuntu Server Network Configuration
+
+A static IPv4 address was configured using
+Netplan to ensure a consistent destination for future
+log forwarding.
+
+![Ubuntu Network Configuration](../screenshots/01-lab-setup/04-ubuntu-server-baseline.png)
+
+### Windows Endpoint Network Configuration
+
+The Windows endpoint receives its network configuration
+automatically through DHCP.
+
+![Windows Network Configuration](../screenshots/01-lab-setup/05-windows-endpoint-baseline.png)
+
+### Network Connectivity Validation
+
+Network connectivity between the Windows endpoint
+and the Ubuntu server was verified using ICMP.
+
+![Connectivity Test](../screenshots/01-lab-setup/06-network-ping-test.png)
