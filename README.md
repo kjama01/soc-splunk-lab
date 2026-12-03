@@ -32,8 +32,8 @@ Once the environment is operational, various security scenarios will be simulate
 - Create security alerts and dashboards
 - Document investigation findings
 
-## Project Status
-In Progress – Lab environment preparation.
+## Project Documentation
+1. [Virtual Lab Infrastructure Setup](docs/01-lab-setup.md)
 
 ## Author
 Kamil
