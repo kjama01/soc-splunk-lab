@@ -12,3 +12,25 @@ The purpose of this stage is to deploy and configure Splunk Enterprise as the ce
 | Hostname | soc-splunk |
 | IP Address | 192.168.100.10 |
 | Software | Splunk Enterprise |
+
+## Installation
+
+Splunk Enterprise was downloaded from the official Splunk website and installed on Ubuntu Server using the Debian package manager (dpkg).
+
+The application was installed in the default directory:
+"/opt/splunk"
+
+## Service Account Configuration
+
+A dedicated Linux system account named "splunk" was created to run the application without root privileges.
+
+The ownership of the installation directory was assigned to the dedicated "splunk" account.
+
+![Splunk Installation](../screenshots/02-splunk-installation/01-splunk-installation.png)
+
+## Initial Startup and Web Access
+
+Splunk Enterprise was successfully started.
+
+The web interface was accessed remotely at our Splunk address: http://192.168.100.10:8000.
+![Splunk Web Interface](../screenshots/02-splunk-installation/02-splunk-web-interface.png)
