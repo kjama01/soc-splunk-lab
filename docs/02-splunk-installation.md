@@ -35,3 +35,17 @@ Splunk Enterprise was successfully started.
 
 The web interface was accessed remotely at our Splunk address: http://192.168.100.10:8000.
 ![Splunk Web Interface](../screenshots/02-splunk-installation/03-splunk-web-interface.png)
+
+## Systemd Service Configuration
+
+Splunk Enterprise was configured as a systemd-managed
+service to ensure automatic startup after a system reboot.
+
+```bash
+sudo /opt/splunk/bin/splunk enable boot-start -systemd-managed 1 -user splunk -group splunk
+```
+
+Automatic startup and service availability were
+successfully validated after rebooting the Ubuntu server.
+
+![Splunk Systemd Service](../screenshots/02-splunk-installation/03-splunk-systemd-service.png)
