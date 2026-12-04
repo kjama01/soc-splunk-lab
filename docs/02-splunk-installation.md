@@ -27,10 +27,11 @@ A dedicated Linux system account named "splunk" was created to run the applicati
 The ownership of the installation directory was assigned to the dedicated "splunk" account.
 
 ![Splunk Installation](../screenshots/02-splunk-installation/01-splunk-installation.png)
+![Splunk Start](../screenshots/02-splunk-installation/02-splunk-start.png)
 
 ## Initial Startup and Web Access
 
 Splunk Enterprise was successfully started.
 
 The web interface was accessed remotely at our Splunk address: http://192.168.100.10:8000.
-![Splunk Web Interface](../screenshots/02-splunk-installation/02-splunk-web-interface.png)
+![Splunk Web Interface](../screenshots/02-splunk-installation/03-splunk-web-interface.png)
