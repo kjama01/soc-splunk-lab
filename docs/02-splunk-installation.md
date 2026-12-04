@@ -50,14 +50,45 @@ successfully validated after rebooting the Ubuntu server.
 
 ![Splunk Systemd Service](../screenshots/02-splunk-installation/04-splunk-systemd-service.png)
 
+## Index Configuration
+
+A dedicated event index named "windows" was created
+to store logs collected from the Windows endpoint.
+
+![Windows Index Configuration](../screenshots/02-splunk-installation/05-windows-index-configuration.png)
+
+## Receiving Configuration
+
+Splunk Enterprise was configured to listen on TCP port
+9997 for incoming data from the Universal Forwarder.
+
 ## Firewall Configuration
 
 Ubuntu's Uncomplicated Firewall (UFW) was enabled
 to restrict unnecessary inbound network traffic.
 
-The following default policies were configured:
+### Default Policies
+
 - Incoming traffic: Deny
 - Outgoing traffic: Allow
 
-Access to Splunk Web (TCP 8000) was restricted
-to the physical host's VMware VMnet8 IP address.
+### Inbound Rules
+
+| Port | Protocol | Allowed Source | Purpose |
+| --- | --- | --- | --- |
+| 8000 | TCP | Physical host | Splunk Web access |
+| 9997 | TCP | 192.168.100.0/24 | Log forwarding |
+
+This configuration reduces the network attack surface
+by allowing only the required inbound services.
+
+![UFW Firewall Configuration](../screenshots/02-splunk-installation/06-ufw-firewall-configuration.png)
+
+## Deployment Summary
+
+Splunk Enterprise has been deployed as a central SIEM
+platform running under a dedicated non-root system account.
+
+The server is configured for automatic startup, restricted
+network access, and incoming Windows event data.
+
