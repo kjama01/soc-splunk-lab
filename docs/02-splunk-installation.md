@@ -48,4 +48,4 @@ sudo /opt/splunk/bin/splunk enable boot-start -systemd-managed 1 -user splunk -g
 Automatic startup and service availability were
 successfully validated after rebooting the Ubuntu server.
 
-![Splunk Systemd Service](../screenshots/02-splunk-installation/03-splunk-systemd-service.png)
+![Splunk Systemd Service](../screenshots/02-splunk-installation/04-splunk-systemd-service.png)
