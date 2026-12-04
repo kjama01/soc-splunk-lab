@@ -49,3 +49,15 @@ Automatic startup and service availability were
 successfully validated after rebooting the Ubuntu server.
 
 ![Splunk Systemd Service](../screenshots/02-splunk-installation/04-splunk-systemd-service.png)
+
+## Firewall Configuration
+
+Ubuntu's Uncomplicated Firewall (UFW) was enabled
+to restrict unnecessary inbound network traffic.
+
+The following default policies were configured:
+- Incoming traffic: Deny
+- Outgoing traffic: Allow
+
+Access to Splunk Web (TCP 8000) was restricted
+to the physical host's VMware VMnet8 IP address.
