@@ -18,7 +18,7 @@ The purpose of this stage is to deploy and configure Splunk Enterprise as the ce
 Splunk Enterprise was downloaded from the official Splunk website and installed on Ubuntu Server using the Debian package manager (dpkg).
 
 The application was installed in the default directory:
-"/opt/splunk"
+`/opt/splunk`
 
 ## Service Account Configuration
 
