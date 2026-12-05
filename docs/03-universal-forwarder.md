@@ -1,3 +1,9 @@
+# 03 - Universal Forwarder Deployment
+
+## Overview
+
+The purpose of this stage is to deploy Splunk Universal Forwarder on the Windows endpoint and establish communication with the central Splunk Enterprise server.
+
 ## Installation
 
 Splunk Universal Forwarder was downloaded from the
