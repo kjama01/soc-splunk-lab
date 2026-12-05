@@ -35,6 +35,7 @@ Once the environment is operational, various security scenarios will be simulate
 ## Project Documentation
 1. [Virtual Lab Infrastructure Setup](docs/01-lab-setup.md)
 2. [Splunk Enterprise Deployment](docs/02-splunk-installation.md)
+3. [Universal Forwarder Deployment](docs/03-universal-forwarder.md)
 
 ## Author
 Kyjama
