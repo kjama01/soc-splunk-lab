@@ -36,6 +36,7 @@ Once the environment is operational, various security scenarios will be simulate
 1. [Virtual Lab Infrastructure Setup](docs/01-lab-setup.md)
 2. [Splunk Enterprise Deployment](docs/02-splunk-installation.md)
 3. [Universal Forwarder Deployment](docs/03-universal-forwarder.md)
-
+4. [Windows Event Collection](docs/04-windows-event-collection.md)
+6. [Sysmon Deployment](docs/05-sysmon-deployment.md)
 ## Author
 Kyjama
