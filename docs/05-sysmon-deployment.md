@@ -103,7 +103,7 @@ Successful Sysmon event ingestion was verified
 in Splunk Enterprise using the following SPL query:
 
 ```spl
-index=windows | stats count by source "
+index=windows | stats count by source
 ```
 
 ![Sysmon Ingestion](../screenshots/05-sysmon-deployment/02-sysmon-splunk-logs.png)
