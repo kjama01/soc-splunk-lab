@@ -27,8 +27,8 @@ index=windows source="WinEventLog:Microsoft-Windows-Sysmon/Operational"
 | fieldsummary
 | table field count
 ```
-![Field Extraction Before](../screenshots/06-splunk-add-ons/01-field-before-extraction.png)
-![Field Extraction Before](../screenshots/06-splunk-add-ons/01-field-before-extraction01.png)
+![Field Extraction Before](../screenshots/06-splunk-add-ons/01-fields-before-extraction.png)
+![Field Extraction Before](../screenshots/06-splunk-add-ons/01-fields-before-extraction01.png)
 ![Field Extraction Before](../screenshots/06-splunk-add-ons/03-sysmon-before-extraction01.png)
 
 ## Technology Add-ons
@@ -66,6 +66,6 @@ again after installing the Windows add-on.
 Additional security-related fields became available
 for structured searches and event analysis.
 
-![Field Extraction After](../screenshots/06-splunk-add-ons/02-field-after-extraction.png)
-![Field Extraction After](../screenshots/06-splunk-add-ons/02-field-after-extraction01.png)
+![Field Extraction After](../screenshots/06-splunk-add-ons/02-fields-after-extraction.png)
+![Field Extraction After](../screenshots/06-splunk-add-ons/02-fields-after-extraction01.png)
 ![Field Extraction After](../screenshots/06-splunk-add-ons/03-sysmon-after-extraction.png)
