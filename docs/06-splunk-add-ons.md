@@ -85,3 +85,9 @@ for structured searches and event analysis.
 ![Field Extraction After](../screenshots/06-splunk-add-ons/02-fields-after-extraction.png)
 ![Field Extraction After](../screenshots/06-splunk-add-ons/02-fields-after-extraction01.png)
 ![Field Extraction After](../screenshots/06-splunk-add-ons/03-sysmon-after-extraction.png)
+
+## Outcome
+
+The installation of Technology Add-ons enabled structured
+access to Windows and Sysmon telemetry through search-time
+field extraction, while preserving the original XML events.
