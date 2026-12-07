@@ -15,21 +15,37 @@ automatically extracted in the initial configuration.
 This limited the ability to perform structured searches and 
 event correlation.
 
-The available fields were examined using:
+The available fields were examined using the `fieldsummary`
+command for both data sources.
+
+### Windows Event Logs
 
 ```spl
-index=windows source="WinEventLog:Security" 
+index=windows source="WinEventLog:Security"
 | fieldsummary
 | table field count
 ```
+
+### Sysmon Events
+
 ```spl
 index=windows source="WinEventLog:Microsoft-Windows-Sysmon/Operational"
 | fieldsummary
 | table field count
 ```
-![Field Extraction Before](../screenshots/06-splunk-add-ons/01-fields-before-extraction.png)
-![Field Extraction Before](../screenshots/06-splunk-add-ons/01-fields-before-extraction01.png)
-![Field Extraction Before](../screenshots/06-splunk-add-ons/03-sysmon-before-extraction.png)
+
+### Security Field Validation
+
+A targeted search was performed to verify the availability
+of specific security-related fields.
+
+```spl
+index=windows sourcetype="XmlWinEventLog:Security"
+| table _time host EventCode EventID SubjectUserName
+```
+![Windows Fields After Extraction](../screenshots/06-splunk-add-ons/02-fields-after-extraction.png)
+![Windows Field Extraction Details](../screenshots/06-splunk-add-ons/02-fields-after-extraction01.png)
+![Sysmon Fields After Extraction](../screenshots/06-splunk-add-ons/03-sysmon-after-extraction.png)
 
 ## Technology Add-ons
 
