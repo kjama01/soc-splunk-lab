@@ -38,5 +38,6 @@ Once the environment is operational, various security scenarios will be simulate
 3. [Universal Forwarder Deployment](docs/03-universal-forwarder.md)
 4. [Windows Event Collection](docs/04-windows-event-collection.md)
 6. [Sysmon Deployment](docs/05-sysmon-deployment.md)
+7. [Splunk Add-ons](docs/06-splunk-add-ons.md)
 ## Author
 Kyjama
