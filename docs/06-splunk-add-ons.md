@@ -29,7 +29,7 @@ index=windows source="WinEventLog:Microsoft-Windows-Sysmon/Operational"
 ```
 ![Field Extraction Before](../screenshots/06-splunk-add-ons/01-fields-before-extraction.png)
 ![Field Extraction Before](../screenshots/06-splunk-add-ons/01-fields-before-extraction01.png)
-![Field Extraction Before](../screenshots/06-splunk-add-ons/03-sysmon-before-extraction01.png)
+![Field Extraction Before](../screenshots/06-splunk-add-ons/03-sysmon-before-extraction.png)
 
 ## Technology Add-ons
 
