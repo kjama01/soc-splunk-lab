@@ -1,0 +1,64 @@
+# 06 - Splunk Add-ons and Data Normalization
+
+## Overview
+
+The purpose of this stage is to improve the usability
+of collected Windows and Sysmon telemetry through
+field extraction and data normalization.
+
+## Initial Data Assessment
+
+Windows events were successfully indexed in XML format.
+However, important security-related fields were not
+automatically extracted in the initial configuration.
+
+This limited the ability to perform structured searches and 
+event correlation.
+
+The available fields were examined using:
+
+```spl
+index=windows source="WinEventLog:Security" 
+| fieldsummary
+| table field count
+```
+
+![Field Extraction Before](../screenshots/06-splunk-add-ons/01-field-before-extraction.png)
+
+## Technology Add-ons
+
+The following add-ons were installed on the Splunk
+Enterprise server:
+
+| Add-on | Purpose |
+| --- | --- |
+| Splunk Add-on for Microsoft Windows | Windows Event Log extraction and normalization |
+| Splunk Add-on for Sysmon | Sysmon telemetry extraction and normalization |
+
+Installation sources:
+
+[Splunk Add-on for Microsoft Windows](https://splunkbase.splunk.com/app/742)
+[Splunk Add-on for Sysmon](https://splunkbase.splunk.com/app/5709)
+
+## Design Decisions and Rationale
+
+Windows Event Logs and Sysmon are widely supported
+data sources with established Splunk integrations.
+Therefore, I decided to use existing Technology Add-ons
+to simplify configuration, ensure consistent field
+extraction, and improve maintainability.
+
+Custom `props.conf` and `transforms.conf` configurations
+are more appropriate when integrating unsupported data
+sources or when existing add-ons require customization.
+
+## Field Extraction Validation
+
+The original field extraction query was executed
+again after installing the Windows add-on.
+
+Additional security-related fields became available
+for structured searches and event analysis.
+
+![Field Extraction After](../screenshots/06-splunk-add-ons/02-field-after-extraction.png)
+
