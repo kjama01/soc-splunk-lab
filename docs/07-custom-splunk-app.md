@@ -100,7 +100,7 @@ generate their XML configurations.
 Both dashboard and navigation XML configurations
 are stored in the project repository.
 
-[Application configuration](../configs/splunk/soc_home_lab/)
+[Application configuration](../configuration/splunk/soc_home_lab/)
 
 ## Outcome
 
