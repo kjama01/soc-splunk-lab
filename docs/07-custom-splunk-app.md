@@ -97,7 +97,7 @@ Dashboards were created using the Save As option
 in Splunk Web, allowing Splunk to automatically
 generate their XML configurations.
 
-Both dashboard and navigation XML configurations
+Dashboard XML configurations
 are stored in the project repository.
 
 [Application configuration](../configuration/splunk/soc_home_lab/)
