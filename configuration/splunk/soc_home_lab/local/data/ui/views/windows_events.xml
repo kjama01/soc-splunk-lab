@@ -1,0 +1,32 @@
+<form version="1.1" theme="dark">
+  <label>Windows Events</label>
+  <fieldset submitButton="false">
+    <input type="time" token="field1">
+      <label></label>
+      <default>
+        <earliest>-24h@h</earliest>
+        <latest>now</latest>
+      </default>
+    </input>
+  </fieldset>
+  <row>
+    <panel>
+      <title>Windows Event Logs</title>
+      <table>
+        <search>
+          <query>index=windows (source="WinEventLog:Security" OR source="WinEventLog:System" OR source="WinEventLog:Application")
+| table _time host source EventCode Computer signature</query>
+          <earliest>0</earliest>
+          <sampleRatio>1</sampleRatio>
+        </search>
+        <option name="count">20</option>
+        <option name="dataOverlayMode">none</option>
+        <option name="drilldown">none</option>
+        <option name="percentagesRow">false</option>
+        <option name="rowNumbers">false</option>
+        <option name="totalsRow">false</option>
+        <option name="wrap">true</option>
+      </table>
+    </panel>
+  </row>
+</form>
