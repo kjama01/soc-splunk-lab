@@ -39,5 +39,6 @@ Once the environment is operational, various security scenarios will be simulate
 4. [Windows Event Collection](docs/04-windows-event-collection.md)
 6. [Sysmon Deployment](docs/05-sysmon-deployment.md)
 7. [Splunk Add-ons](docs/06-splunk-add-ons.md)
+8. [Custom Splunk App](docs/07-custom-splunk-app.md)
 ## Author
 Kyjama
