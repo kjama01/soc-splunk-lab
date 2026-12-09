@@ -32,6 +32,8 @@ security monitoring.
   - Microsoft Sysmon – Advanced endpoint telemetry
   - Windows Security Event Logs – Authentication and security auditing
 
+![Lab Architecture](architecture/lab-architecture.png)
+
 ## Project Objectives
 
 - Virtualized SOC infrastructure
