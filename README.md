@@ -40,5 +40,6 @@ Once the environment is operational, various security scenarios will be simulate
 6. [Sysmon Deployment](docs/05-sysmon-deployment.md)
 7. [Splunk Add-ons](docs/06-splunk-add-ons.md)
 8. [Custom Splunk App](docs/07-custom-splunk-app.md)
+9. [Basic Security Scenarios and Detection Testing](docs/08-security-scenarios.md)
 ## Author
 Kyjama
