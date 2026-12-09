@@ -11,12 +11,22 @@ The primary goal of this project is to gain hands-on experience in designing, de
 
 The project focuses primarily on building the underlying infrastructure, configuring SIEM components, integrating Windows log sources, and establishing a reliable log collection pipeline.
 
-Once the environment is operational, various security scenarios will be simulated, and the resulting logs will be collected and analyzed to identify suspicious activities, test detection rules, and evaluate the effectiveness of the monitoring setup.
+After deploying and configuring the environment,
+basic security scenarios were performed to validate
+log collection, field extraction, detection rules,
+and automated alerting.
 
-## Planned Lab Architecture
+A custom Splunk application and dedicated dashboards
+were created to improve log visualization and
+security monitoring.
+
+## Lab Architecture
 - **Virtualization Platform:** VMware Workstation Pro
 - **SIEM Server (Linux VM)**
   - Splunk Enterprise
+  - Splunk Technology Add-ons
+  - UFW Firewall
+  - Custom SOC Application
 - **Monitored Endpoint (Windows 11 VM):**
   - Splunk Universal Forwarder – Log collection and forwarding
   - Microsoft Sysmon – Advanced endpoint telemetry
@@ -24,13 +34,14 @@ Once the environment is operational, various security scenarios will be simulate
 
 ## Project Objectives
 
-- Build a virtual SOC environment
-- Collect Windows Event Logs
-- Forward security logs to Splunk
-- Analyze events using SPL queries
-- Detect suspicious activity
-- Create security alerts and dashboards
-- Document investigation findings
+- Virtualized SOC infrastructure
+- SIEM deployment and configuration
+- Centralized Windows and Sysmon log collection
+- Field extraction and normalization using Technology Add-ons
+- Custom Splunk application with dedicated log views
+- Basic security scenarios and detection testing using SPL
+- Automated security alerts
+- Centralized SOC monitoring dashboard
 
 ## Project Documentation
 1. [Virtual Lab Infrastructure Setup](docs/01-lab-setup.md)
