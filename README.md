@@ -27,6 +27,7 @@ security monitoring.
   - Splunk Technology Add-ons
   - UFW Firewall
   - Custom SOC Application
+  - Detections & Alerts
 - **Monitored Endpoint (Windows 11 VM):**
   - Splunk Universal Forwarder – Log collection and forwarding
   - Microsoft Sysmon – Advanced endpoint telemetry
