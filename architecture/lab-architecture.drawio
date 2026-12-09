@@ -1,0 +1,66 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Strona-1" id="Ut8RSSBxHBeQCWMQPe_n">
+    <mxGraphModel dx="1294" dy="821" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="light-dark(#FFFFFF,#FFFFFF)" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Ff2oiPe82EFmi-2mzU51-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=light-dark(#FFFFFF,#000000);strokeWidth=2;fontSize=13;fontColor=#1B1F24;fillColor=light-dark(#EEF4FF,#000000);roundedPerimeter=1;opacity=74;opacityGroup=1;" value="" vertex="1">
+          <mxGeometry height="470.1" width="396" x="216" y="349" as="geometry" />
+        </mxCell>
+        <mxCell id="Ff2oiPe82EFmi-2mzU51-14" edge="1" parent="1" source="Ff2oiPe82EFmi-2mzU51-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="Ff2oiPe82EFmi-2mzU51-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ff2oiPe82EFmi-2mzU51-15" connectable="0" parent="Ff2oiPe82EFmi-2mzU51-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="TCP 9997" vertex="1">
+          <mxGeometry relative="1" x="-0.5193" as="geometry">
+            <mxPoint x="13" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ff2oiPe82EFmi-2mzU51-17" connectable="0" parent="Ff2oiPe82EFmi-2mzU51-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Logs" vertex="1">
+          <mxGeometry relative="1" x="-0.5193" as="geometry">
+            <mxPoint x="11" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ff2oiPe82EFmi-2mzU51-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;roundedPerimeter=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;&lt;div&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(rgb(27, 31, 36), rgb(207, 211, 215)); font-size: 13px;&quot;&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(rgb(27, 31, 36), rgb(207, 211, 215)); font-size: 13px;&quot;&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;SOC-WIN11-01&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;/font&gt;&lt;/b&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Windows 11&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Windows Event Logs&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Splunk Universal&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Forwarder&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="212" width="125" x="265.85" y="561" as="geometry" />
+        </mxCell>
+        <mxCell id="Ff2oiPe82EFmi-2mzU51-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=light-dark(#CC6600,#FF8000);strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=light-dark(#CC6600,#FF9933);roundedPerimeter=1;opacity=45;opacityGroup=1;" value="&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(rgb(27, 31, 36), rgb(207, 211, 215)); font-size: 13px;&quot;&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;SOC-SPLUNK&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;/font&gt;&lt;/b&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Ubuntu Server&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;192.168.100.10&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;UFW Firewall&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Splunk Enterprise&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Technology Add-ons&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;SOC Home Lab App&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Detections &amp;amp; Alerts&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="212" width="120" x="446.85" y="561" as="geometry" />
+        </mxCell>
+        <mxCell id="Ff2oiPe82EFmi-2mzU51-12" edge="1" parent="1" source="Ff2oiPe82EFmi-2mzU51-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="Ff2oiPe82EFmi-2mzU51-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="414.85" y="492.2" />
+              <mxPoint x="506.85" y="492.2" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ff2oiPe82EFmi-2mzU51-13" connectable="0" parent="Ff2oiPe82EFmi-2mzU51-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="TCP 8000" vertex="1">
+          <mxGeometry relative="1" x="-0.0454" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ff2oiPe82EFmi-2mzU51-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2,#FFFFFF);strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=light-dark(#EEF4FF,#808080);roundedPerimeter=1;" value="&lt;b&gt;Web Browser&lt;/b&gt;&lt;div&gt;Splunk Web&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="354.85" y="392" as="geometry" />
+        </mxCell>
+        <mxCell id="Ff2oiPe82EFmi-2mzU51-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="Physical Host - Windows" vertex="1">
+          <mxGeometry height="20" width="155" x="339.85" y="349" as="geometry" />
+        </mxCell>
+        <mxCell id="Ff2oiPe82EFmi-2mzU51-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=light-dark(#1B1F24,#999999);" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;VMWare Workstation Pro&lt;/font&gt;" vertex="1">
+          <mxGeometry height="10" width="155" x="339.85" y="369" as="geometry" />
+        </mxCell>
+        <mxCell id="Ff2oiPe82EFmi-2mzU51-9" parent="1" style="image;aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Personal_Computer.svg;points=[[0.5,0.102,0],[0.5,0.932,0],[0.172,0.5,0],[0.997,0.576,0],[0.993,0.323,0],[0.993,0.832,0],[0,0.782,0],[0.173,0.033,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="61.800000000000004" width="45.6" x="305.55" y="569.1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ff2oiPe82EFmi-2mzU51-10" parent="1" style="image;aspect=fixed;html=1;align=center;shadow=0;dashed=0;image=img/lib/allied_telesis/computer_and_terminals/Server_Desktop.svg;points=[[0.5,0.062,0],[0.5,0.932,0],[0,0.555,0],[1,0.44,0],[1,0.16,0],[0.996,0.725,0],[0.004,0.84,0],[0.004,0.27,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="54" width="42.599999999999994" x="485.55" y="569.1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ff2oiPe82EFmi-2mzU51-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;fillColor=none;dashed=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="273.5" width="331.7" x="251.49999999999997" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="Ff2oiPe82EFmi-2mzU51-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=12;fontColor=light-dark(#FFFFFF,#FFFFFF);" value="VMnet8 - NAT Network&lt;div&gt;192.168.100.0/24&lt;/div&gt;" vertex="1">
+          <mxGeometry height="61.8" width="148" x="346.85" y="507.3" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
