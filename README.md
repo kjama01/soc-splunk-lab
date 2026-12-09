@@ -42,5 +42,6 @@ Once the environment is operational, various security scenarios will be simulate
 7. [Custom Splunk App](docs/07-custom-splunk-app.md)
 8. [Basic Security Scenarios and Detection Testing](docs/08-security-scenarios.md)
 9. [Alert Configuration](docs/09-alert-configuration.md)
+10. [SOC Monitoring Dashboard](docs/10-soc-monitoring-dashboard.md)
 ## Author
 Kyjama
