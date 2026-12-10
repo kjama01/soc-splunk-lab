@@ -47,15 +47,19 @@ security monitoring.
 - Centralized SOC monitoring dashboard
 
 ## Project Documentation
-1. [Virtual Lab Infrastructure Setup](docs/01-lab-setup.md)
-2. [Splunk Enterprise Deployment](docs/02-splunk-installation.md)
-3. [Universal Forwarder Deployment](docs/03-universal-forwarder.md)
-4. [Windows Event Collection](docs/04-windows-event-collection.md)
-5. [Sysmon Deployment](docs/05-sysmon-deployment.md)
-6. [Splunk Add-ons](docs/06-splunk-add-ons.md)
-7. [Custom Splunk App](docs/07-custom-splunk-app.md)
-8. [Basic Security Scenarios and Detection Testing](docs/08-security-scenarios.md)
-9. [Alert Configuration](docs/09-alert-configuration.md)
-10. [SOC Monitoring Dashboard](docs/10-soc-monitoring-dashboard.md)
+
+| Stage | Documentation |
+|---|---|
+| 01 | [Virtual Lab Infrastructure Setup](docs/01-lab-setup.md) |
+| 02 | [Splunk Enterprise Deployment](docs/02-splunk-installation.md) |
+| 03 | [Universal Forwarder Deployment](docs/03-universal-forwarder.md) |
+| 04 | [Windows Event Collection](docs/04-windows-event-collection.md) |
+| 05 | [Sysmon Deployment](docs/05-sysmon-deployment.md) |
+| 06 | [Splunk Add-ons](docs/06-splunk-add-ons.md) |
+| 07 | [Custom Splunk App](docs/07-custom-splunk-app.md) |
+| 08 | [Basic Security Scenarios and Detection Testing](docs/08-security-scenarios.md) |
+| 09 | [Alert Configuration](docs/09-alert-configuration.md) |
+| 10 | [SOC Monitoring Dashboard](docs/10-soc-monitoring-dashboard.md) |
+
 ## Author
 Kyjama
